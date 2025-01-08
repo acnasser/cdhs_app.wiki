@@ -2,4 +2,4 @@
  Users are able to create accounts
  - Job Seekers 
  - Employers
-(FURTHER EXPLANATION REQUIRED)
+- (FURTHER EXPLANATION REQUIRED)
