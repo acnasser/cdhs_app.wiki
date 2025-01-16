@@ -1,5 +1,11 @@
 # Welcome to the home page, I will try to post updates here. 
 
+Here are the first steps. Looking forward to the completion of this project!
+
+![image](https://github.com/user-attachments/assets/37babc8b-922c-4992-b99c-e5f307a96369)
+
+
+
 Anyways, the first steps are done. Users can choose between being an employer/job seeker
 - Information is stored in the firebase/firestore
 - There is still much work to be done, but we will take the small celebration.
